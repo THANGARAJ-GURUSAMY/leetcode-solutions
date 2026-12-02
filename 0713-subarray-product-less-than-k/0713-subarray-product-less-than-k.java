@@ -4,9 +4,9 @@ class Solution {
         {
             return 0;
         }
-        int i=0;
         int p=1;
         int c=0;
+        int i=0;
         for(int j=0;j<nums.length;j++)
         {
             p*=nums[j];
