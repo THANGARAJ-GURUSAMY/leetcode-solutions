@@ -1,8 +1,8 @@
 class Solution {
     public int numberOfSubarrays(int[] nums, int k) {
         int i=0;
-        int c=0;
         int c1=0;
+        int c=0;
         int ans=0;
         for(int j=0;j<nums.length;j++)
         {
