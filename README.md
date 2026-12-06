@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0055-jump-game) |
+| [0056-merge-intervals](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0056-merge-intervals) |
 | [0059-spiral-matrix-ii](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0059-spiral-matrix-ii) |
 | [0064-minimum-path-sum](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0066-plus-one) |
@@ -994,6 +995,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0018-4sum) |
 | [0049-group-anagrams](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0049-group-anagrams) |
+| [0056-merge-intervals](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0056-merge-intervals) |
 | [0088-merge-sorted-array](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0169-majority-element) |
@@ -1880,6 +1882,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Quicksort
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0056-merge-intervals) |
 | [0455-assign-cookies](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0455-assign-cookies) |
 ## Hungarian Algorithm
 |  |
