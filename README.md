@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0303-range-sum-query-immutable](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0303-range-sum-query-immutable) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0322-coin-change](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0322-coin-change) |
+| [0330-patching-array](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0330-patching-array) |
 | [0347-top-k-frequent-elements](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -1291,6 +1292,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0179-largest-number](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0179-largest-number) |
 | [0316-remove-duplicate-letters](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0316-remove-duplicate-letters) |
+| [0330-patching-array](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0330-patching-array) |
 | [0376-wiggle-subsequence](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0376-wiggle-subsequence) |
 | [0402-remove-k-digits](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0402-remove-k-digits) |
 | [0409-longest-palindrome](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0409-longest-palindrome) |
