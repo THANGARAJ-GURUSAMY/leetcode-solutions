@@ -919,6 +919,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0788-rotated-digits](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0788-rotated-digits) |
 | [0836-rectangle-overlap](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0877-stone-game) |
+| [0991-broken-calculator](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0991-broken-calculator) |
 | [1201-ugly-number-iii](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1201-ugly-number-iii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1248-count-number-of-nice-subarrays) |
 | [1250-check-if-it-is-a-good-array](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1250-check-if-it-is-a-good-array) |
@@ -1314,6 +1315,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0948-bag-of-tokens](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0948-bag-of-tokens) |
 | [0984-string-without-aaa-or-bbb](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0984-string-without-aaa-or-bbb) |
+| [0991-broken-calculator](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0991-broken-calculator) |
 | [1024-video-stitching](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1024-video-stitching) |
 | [1029-two-city-scheduling](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1029-two-city-scheduling) |
 | [1054-distant-barcodes](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1054-distant-barcodes) |
