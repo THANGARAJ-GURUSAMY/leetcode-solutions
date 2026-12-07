@@ -117,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1024-video-stitching](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1024-video-stitching) |
 | [1029-two-city-scheduling](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1029-two-city-scheduling) |
 | [1046-last-stone-weight](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1046-last-stone-weight) |
+| [1054-distant-barcodes](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1054-distant-barcodes) |
 | [1089-duplicate-zeros](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1089-duplicate-zeros) |
 | [1094-car-pooling](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1094-car-pooling) |
 | [1109-corporate-flight-bookings](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1109-corporate-flight-bookings) |
@@ -655,6 +656,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0930-binary-subarrays-with-sum](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0930-binary-subarrays-with-sum) |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0974-subarray-sums-divisible-by-k) |
+| [1054-distant-barcodes](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1054-distant-barcodes) |
 | [1096-brace-expansion-ii](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1096-brace-expansion-ii) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1189-maximum-number-of-balloons](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1189-maximum-number-of-balloons) |
@@ -1040,6 +1042,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0948-bag-of-tokens](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0948-bag-of-tokens) |
 | [0977-squares-of-a-sorted-array](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1029-two-city-scheduling](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1029-two-city-scheduling) |
+| [1054-distant-barcodes](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1054-distant-barcodes) |
 | [1094-car-pooling](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1094-car-pooling) |
 | [1096-brace-expansion-ii](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
@@ -1178,6 +1181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0767-reorganize-string](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0767-reorganize-string) |
 | [0819-most-common-word](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0819-most-common-word) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0884-uncommon-words-from-two-sentences) |
+| [1054-distant-barcodes](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1054-distant-barcodes) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1189-maximum-number-of-balloons](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1189-maximum-number-of-balloons) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1221-split-a-string-in-balanced-strings) |
@@ -1300,6 +1304,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0948-bag-of-tokens](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0948-bag-of-tokens) |
 | [1024-video-stitching](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1024-video-stitching) |
 | [1029-two-city-scheduling](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1029-two-city-scheduling) |
+| [1054-distant-barcodes](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1054-distant-barcodes) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1323-maximum-69-number](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1323-maximum-69-number) |
@@ -1596,6 +1601,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0692-top-k-frequent-words](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0692-top-k-frequent-words) |
 | [0767-reorganize-string](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0767-reorganize-string) |
 | [1046-last-stone-weight](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1046-last-stone-weight) |
+| [1054-distant-barcodes](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1054-distant-barcodes) |
 | [1094-car-pooling](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1094-car-pooling) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
