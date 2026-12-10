@@ -1,19 +1,15 @@
 class Solution {
     public int minimumCost(int[] cost) {
-        List<Integer> l=new ArrayList<>();
-        for(int t:cost)
+        int sum=0;
+        Arrays.sort(cost);
+        for(int i=cost.length-1;i>=0;i--)
         {
-            l.add(t);
-        }
-        Collections.sort(l,Collections.reverseOrder());
-        int ans=0;
-        for(int i=0;i<l.size();i++)
-        {
-            if((i+1)%3!=0)
+            if((cost.length-1-i)%3!=2)
             {
-                ans+=l.get(i);
+            sum+=cost[i];
             }
+
         }
-        return ans;
+        return sum;
     }
 }
