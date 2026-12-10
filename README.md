@@ -113,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0948-bag-of-tokens](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0948-bag-of-tokens) |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0974-subarray-sums-divisible-by-k) |
+| [0976-largest-perimeter-triangle](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0976-largest-perimeter-triangle) |
 | [0977-squares-of-a-sorted-array](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1004-max-consecutive-ones-iii) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1005-maximize-sum-of-array-after-k-negations) |
@@ -926,6 +927,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0788-rotated-digits](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0788-rotated-digits) |
 | [0836-rectangle-overlap](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0877-stone-game) |
+| [0976-largest-perimeter-triangle](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0976-largest-perimeter-triangle) |
 | [0991-broken-calculator](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0991-broken-calculator) |
 | [1201-ugly-number-iii](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1201-ugly-number-iii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1248-count-number-of-nice-subarrays) |
@@ -1057,6 +1059,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0905-sort-array-by-parity](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0922-sort-array-by-parity-ii) |
 | [0948-bag-of-tokens](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0948-bag-of-tokens) |
+| [0976-largest-perimeter-triangle](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0976-largest-perimeter-triangle) |
 | [0977-squares-of-a-sorted-array](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1029-two-city-scheduling](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1029-two-city-scheduling) |
@@ -1325,6 +1328,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0881-boats-to-save-people](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0881-boats-to-save-people) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0948-bag-of-tokens](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0948-bag-of-tokens) |
+| [0976-largest-perimeter-triangle](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0976-largest-perimeter-triangle) |
 | [0984-string-without-aaa-or-bbb](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0984-string-without-aaa-or-bbb) |
 | [0991-broken-calculator](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0991-broken-calculator) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1005-maximize-sum-of-array-after-k-negations) |
@@ -1957,6 +1961,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0056-merge-intervals](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0056-merge-intervals) |
 | [0455-assign-cookies](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0455-assign-cookies) |
+| [0976-largest-perimeter-triangle](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0976-largest-perimeter-triangle) |
 ## Hungarian Algorithm
 |  |
 | ------- |
@@ -1977,4 +1982,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/2097-valid-arrangement-of-pairs) |
+## Polygons
+|  |
+| ------- |
+| [0976-largest-perimeter-triangle](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0976-largest-perimeter-triangle) |
 <!---LeetCode Topics End-->
