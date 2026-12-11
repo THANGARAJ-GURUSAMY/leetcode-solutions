@@ -1,17 +1,12 @@
-
-import java.util.*;
-
 class Solution {
     public int minMoves2(int[] nums) {
         Arrays.sort(nums);
-
-        int median = nums[nums.length / 2];
-        int moves = 0;
-
-        for (int num : nums) {
-            moves += Math.abs(num - median);
+        int mid=nums[nums.length/2];
+        int c=0;
+        for(int t:nums)
+        {
+            c+=Math.abs(t-mid);
         }
-
-        return moves;
+        return c;
     }
 }
