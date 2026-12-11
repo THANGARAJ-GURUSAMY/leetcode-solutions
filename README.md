@@ -580,6 +580,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3931-check-adjacent-digit-differences](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/3931-check-adjacent-digit-differences) |
 | [3941-password-strength](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/3941-password-strength) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
+| [3983-subsequence-after-one-replacement](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/3983-subsequence-after-one-replacement) |
 | [4006-count-valid-prefixes](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/4006-count-valid-prefixes) |
 ## Simulation
 |  |
@@ -889,6 +890,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3794-reverse-string-prefix](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/3794-reverse-string-prefix) |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## String Matching
 |  |
 | ------- |
