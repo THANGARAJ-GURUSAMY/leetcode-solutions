@@ -1,28 +1,52 @@
+
 class Solution {
     public int minDominoRotations(int[] tops, int[] bottoms) {
-        int n=tops.length;
-        int ans=Math.min(check(tops[0],tops,bottoms,n),check(bottoms[0],tops,bottoms,n));
-        return ans==Integer.MAX_VALUE? -1:ans;
-    }
-    public int check(int target,int[] top,int[] bottom,int n)
-    {
-        int rtop=0;
-        int rbottom=0;
-        for(int i=0;i<n;i++)
+        int c1=0;
+        int c2=0;
+        int target=tops[0];
+
+        for(int i=0;i<tops.length;i++)
         {
-        if(top[i]!=target&&bottom[i]!=target)
+            if(tops[i]!=target && bottoms[i]!=target)
+            {
+                c1=-1;
+                c2=-1;
+                break;
+            }
+
+            if(tops[i]!=target)
+                c1++;
+
+            if(bottoms[i]!=target)
+                c2++;
+        }
+
+        if(c1==-1)
         {
-            return Integer.MAX_VALUE;
+            c1=0;
+            c2=0;
+            target=bottoms[0];
+
+            for(int i=0;i<tops.length;i++)
+            {
+                if(tops[i]!=target && bottoms[i]!=target)
+                {
+                    c1=-1;
+                    c2=-1;
+                    break;
+                }
+
+                if(tops[i]!=target)
+                    c1++;
+
+                if(bottoms[i]!=target)
+                    c2++;
+            }
         }
-        if(top[i]!=target)
-        {
-            rtop++;
-        }
-        if(bottom[i]!=target)
-        {
-            rbottom++;
-        }
-        }
-        return Math.min(rtop,rbottom);
+
+        if(c1==-1)
+            return -1;
+
+        return Math.min(c1,c2);
     }
 }
