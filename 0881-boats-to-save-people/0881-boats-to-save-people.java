@@ -1,25 +1,23 @@
-
-import java.util.*;
-
 class Solution {
     public int numRescueBoats(int[] people, int limit) {
         Arrays.sort(people);
-
-        int i = 0;
-        int j = people.length - 1;
-        int c = 0;
-
-        while (i <= j) {
-            if (people[i] + people[j] <= limit) {
-                i++;
-                j--;
-            } else {
-                j--;
+        int l=0;
+        int r=people.length-1;
+        int c=0;
+        while(l<=r)
+        {
+            int sum=people[l]+people[r];
+            if(sum<=limit)
+            {
+                l++;
+                r--;
             }
-
+            else
+            {
+                r--;
+            }
             c++;
         }
-
         return c;
     }
 }
