@@ -129,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1109-corporate-flight-bookings](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1109-corporate-flight-bookings) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1202-smallest-string-with-swaps](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
+| [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1248-count-number-of-nice-subarrays](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1248-count-number-of-nice-subarrays) |
 | [1250-check-if-it-is-a-good-array](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1250-check-if-it-is-a-good-array) |
 | [1254-number-of-closed-islands](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1254-number-of-closed-islands) |
@@ -935,6 +936,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0976-largest-perimeter-triangle](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0976-largest-perimeter-triangle) |
 | [0991-broken-calculator](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0991-broken-calculator) |
 | [1201-ugly-number-iii](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1201-ugly-number-iii) |
+| [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1248-count-number-of-nice-subarrays](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1248-count-number-of-nice-subarrays) |
 | [1250-check-if-it-is-a-good-array](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1250-check-if-it-is-a-good-array) |
 | [1266-minimum-time-visiting-all-points](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1266-minimum-time-visiting-all-points) |
@@ -1342,6 +1344,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1029-two-city-scheduling](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1029-two-city-scheduling) |
 | [1054-distant-barcodes](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1054-distant-barcodes) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1081-smallest-subsequence-of-distinct-characters) |
+| [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1323-maximum-69-number](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1323-maximum-69-number) |
 | [1326-minimum-number-of-taps-to-open-to-water-a-garden](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1326-minimum-number-of-taps-to-open-to-water-a-garden) |
