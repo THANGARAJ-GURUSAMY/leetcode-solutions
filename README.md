@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0040-combination-sum-ii) |
 | [0045-jump-game-ii](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0045-jump-game-ii) |
+| [0046-permutations](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0046-permutations) |
 | [0048-rotate-image](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0053-maximum-subarray) |
@@ -1913,6 +1914,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0022-generate-parentheses) |
 | [0039-combination-sum](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0040-combination-sum-ii) |
+| [0046-permutations](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0090-subsets-ii) |
 | [0113-path-sum-ii](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0113-path-sum-ii) |
