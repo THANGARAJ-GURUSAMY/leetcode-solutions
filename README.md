@@ -1169,6 +1169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0877-stone-game](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0877-stone-game) |
 | [1024-video-stitching](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1024-video-stitching) |
 | [1137-n-th-tribonacci-number](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1137-n-th-tribonacci-number) |
+| [1220-count-vowels-permutation](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1220-count-vowels-permutation) |
 | [1301-number-of-paths-with-max-score](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1301-number-of-paths-with-max-score) |
 | [1320-minimum-distance-to-type-a-word-using-two-fingers](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1320-minimum-distance-to-type-a-word-using-two-fingers) |
 | [1326-minimum-number-of-taps-to-open-to-water-a-garden](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1326-minimum-number-of-taps-to-open-to-water-a-garden) |
