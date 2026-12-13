@@ -1164,6 +1164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0746-min-cost-climbing-stairs](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0746-min-cost-climbing-stairs) |
 | [0788-rotated-digits](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0788-rotated-digits) |
+| [0790-domino-and-tromino-tiling](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0790-domino-and-tromino-tiling) |
 | [0845-longest-mountain-in-array](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0845-longest-mountain-in-array) |
 | [0877-stone-game](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0877-stone-game) |
 | [1024-video-stitching](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1024-video-stitching) |
