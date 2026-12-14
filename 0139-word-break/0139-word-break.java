@@ -1,20 +1,19 @@
 class Solution {
     public boolean wordBreak(String s, List<String> wordDict) {
-        Set<String> set=new HashSet<>(wordDict);
-        boolean[] a=new boolean[s.length()+1];
-        a[0]=true;
+        boolean[] dp=new boolean[s.length()+1];
+        dp[0]=true;
         for(int i=1;i<=s.length();i++)
         {
             for(int j=0;j<i;j++)
             {
-                if(a[j]&&set.contains(s.substring(j,i)))
+                String m=s.substring(j,i);
+                if(wordDict.contains(m)&&dp[j])
                 {
-                    a[i]=true;
+                    dp[i]=true;
                     break;
                 }
             }
-
         }
-        return a[s.length()];
+        return dp[s.length()];
     }
 }
