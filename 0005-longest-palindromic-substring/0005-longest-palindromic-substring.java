@@ -1,39 +1,34 @@
 class Solution {
-    public static boolean isPalindrome(String s)
-    {
-        int l=0;
-        int r=s.length()-1;
-        while(l<r)
-        {
-            if(s.charAt(l)!=s.charAt(r))
-            {
-                return false;
-            }
-            l++;
-            r--;
-        }
-        return true;
-    }
     public String longestPalindrome(String s) {
-        if(s.length()<2)
+        int max=0;
+        int st=0;
+        for(int i=0;i<s.length();i++)
         {
-            return s;
-        }
-        String res="";
-        for(int i=0;i<s.length()-1;i++)
-        {
-            for(int j=i;j<s.length();j++)
+            int l=i;
+            int r=i;
+            while(l>=0&&r<s.length()&&s.charAt(l)==s.charAt(r))
             {
-                String m=s.substring(i,j+1);
-                if(isPalindrome(m))
+                if(r-l+1>max)
                 {
-                    if(m.length()>res.length())
-                    {
-                        res=m;
-                    }
+                    max=r-l+1;
+                    st=l;
                 }
+                l--;
+                r++;
+            }
+            l=i;
+            r=i+1;
+            while(l>=0&&r<s.length()&&s.charAt(l)==s.charAt(r))
+            {
+                if(r-l+1>max)
+                {
+                    max=r-l+1;
+                    st=l;
+                }
+                l--;
+                r++;
             }
         }
-        return res;
+        return s.substring(st,st+max);
     }
 }
