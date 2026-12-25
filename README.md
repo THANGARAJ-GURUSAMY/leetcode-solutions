@@ -135,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1029-two-city-scheduling](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1029-two-city-scheduling) |
 | [1043-partition-array-for-maximum-sum](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1043-partition-array-for-maximum-sum) |
 | [1046-last-stone-weight](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1046-last-stone-weight) |
+| [1049-last-stone-weight-ii](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1049-last-stone-weight-ii) |
 | [1054-distant-barcodes](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1054-distant-barcodes) |
 | [1089-duplicate-zeros](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1089-duplicate-zeros) |
 | [1094-car-pooling](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1094-car-pooling) |
@@ -1200,6 +1201,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0983-minimum-cost-for-tickets](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0983-minimum-cost-for-tickets) |
 | [1024-video-stitching](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1024-video-stitching) |
 | [1043-partition-array-for-maximum-sum](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1043-partition-array-for-maximum-sum) |
+| [1049-last-stone-weight-ii](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1049-last-stone-weight-ii) |
 | [1137-n-th-tribonacci-number](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1137-n-th-tribonacci-number) |
 | [1143-longest-common-subsequence](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1143-longest-common-subsequence) |
 | [1220-count-vowels-permutation](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1220-count-vowels-permutation) |
@@ -1918,6 +1920,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0474-ones-and-zeroes](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0518-coin-change-ii) |
+| [1049-last-stone-weight-ii](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1049-last-stone-weight-ii) |
 ## Complete Knapsack
 |  |
 | ------- |
@@ -2100,4 +2103,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0416-partition-equal-subset-sum](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0416-partition-equal-subset-sum) |
 | [0474-ones-and-zeroes](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0494-target-sum) |
+| [1049-last-stone-weight-ii](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1049-last-stone-weight-ii) |
 <!---LeetCode Topics End-->
