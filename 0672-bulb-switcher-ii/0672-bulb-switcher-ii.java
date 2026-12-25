@@ -1,49 +1,10 @@
-
 class Solution {
     public int flipLights(int n, int presses) {
-
-        Set<String> set = new HashSet<>();
-
-        for (int mask = 0; mask < 16; mask++) {
-
-            int count = Integer.bitCount(mask);
-
-            if (count > presses) {
-                continue;
-            }
-
-            if ((presses - count) % 2 != 0) {
-                continue;
-            }
-
-            StringBuilder sb = new StringBuilder();
-
-            for (int i = 1; i <= Math.min(n, 6); i++) {
-
-                int bulb = 1;
-
-                if ((mask & 1) != 0) {
-                    bulb ^= 1;
-                }
-
-                if ((mask & 2) != 0 && i % 2 == 0) {
-                    bulb ^= 1;
-                }
-
-                if ((mask & 4) != 0 && i % 2 == 1) {
-                    bulb ^= 1;
-                }
-
-                if ((mask & 8) != 0 && i % 3 == 1) {
-                    bulb ^= 1;
-                }
-
-                sb.append(bulb);
-            }
-
-            set.add(sb.toString());
-        }
-
-        return set.size();
+        if (presses == 0) return 1;
+        if (n == 1) return 2;
+        if (n == 2) return presses == 1 ? 3 : 4;
+        if (presses == 1) return 4;
+        if (presses == 2) return 7;
+        return 8;
     }
 }
