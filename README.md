@@ -114,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0845-longest-mountain-in-array](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0845-longest-mountain-in-array) |
 | [0860-lemonade-change](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0860-lemonade-change) |
 | [0877-stone-game](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0877-stone-game) |
+| [0879-profitable-schemes](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0879-profitable-schemes) |
 | [0881-boats-to-save-people](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0881-boats-to-save-people) |
 | [0904-fruit-into-baskets](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0904-fruit-into-baskets) |
 | [0905-sort-array-by-parity](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0905-sort-array-by-parity) |
@@ -1198,6 +1199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0790-domino-and-tromino-tiling](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0790-domino-and-tromino-tiling) |
 | [0845-longest-mountain-in-array](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0845-longest-mountain-in-array) |
 | [0877-stone-game](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0877-stone-game) |
+| [0879-profitable-schemes](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0879-profitable-schemes) |
 | [0983-minimum-cost-for-tickets](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0983-minimum-cost-for-tickets) |
 | [1024-video-stitching](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1024-video-stitching) |
 | [1043-partition-array-for-maximum-sum](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1043-partition-array-for-maximum-sum) |
@@ -1920,6 +1922,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0474-ones-and-zeroes](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0518-coin-change-ii) |
+| [0879-profitable-schemes](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0879-profitable-schemes) |
 | [1049-last-stone-weight-ii](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1049-last-stone-weight-ii) |
 ## Complete Knapsack
 |  |
@@ -2103,5 +2106,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0416-partition-equal-subset-sum](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0416-partition-equal-subset-sum) |
 | [0474-ones-and-zeroes](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0494-target-sum) |
+| [0879-profitable-schemes](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/0879-profitable-schemes) |
 | [1049-last-stone-weight-ii](https://github.com/THANGARAJ-GURUSAMY/leetcode-solutions/tree/master/1049-last-stone-weight-ii) |
 <!---LeetCode Topics End-->
